@@ -58,6 +58,12 @@
 | `HomeScreen.js` | **Hardcoded voucher** | Lines 290-305: Static promo banner |
 | `HomeScreen.js` | **Hardcoded nearest salon** | Lines 316-339: Static salon card |
 
+### ✅ Firebase Optimization & Caching (New)
+- **1-Hour Cache Strategy**: Implemented for Categories, Appointments, and Favorites to reduce read costs.
+- **Smart Invalidation**:
+  - Adding/Removing Favorite -> Invalidates Favorites & Appointments cache.
+  - Booking/Canceling Appointment -> Invalidates Appointments & Favorites cache.
+
 ---
 
 ## 1️⃣ ONBOARDING MODULE ✅
